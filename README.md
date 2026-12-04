@@ -2,35 +2,61 @@
   <img src="assets/banner.svg" alt="MW Developer Lab — Mert Mustafa Arısoy" width="100%" />
 </div>
 
-## A little about me
+<div align="center">
 
-I'm a software development student based in İzmir, Türkiye. I enjoy turning everyday problems into practical applications, with a particular interest in backend systems, database design and motorcycles.
+**I build what I wish existed.**
 
-I build, test and iterate — from the first idea to a working product.
+Software development student · İzmir, Türkiye
 
-## Selected work
+[Selected work](#01--selected-work) · [Toolbox](#02--toolbox) · [Currently exploring](#03--currently-exploring) · [All repositories](https://github.com/mwerrtt?tab=repositories)
 
-[![MotoLog — motorcycle maintenance and service tracking](assets/motolog.svg)](https://github.com/mwerrtt/motosiklet-bakim-takip)
+</div>
 
-[![Dijital Gimbal — e-commerce application](assets/dijital-gimbal.svg)](https://github.com/mwerrtt/dijitalgimball)
+I enjoy turning everyday problems into practical software — from financial planning and motorcycle maintenance to learning tools and small web utilities. My focus is backend development, data modeling, and building applications that are useful beyond the classroom.
 
-## Currently exploring
+## 01 — Selected work
 
-- Personal finance and shared expense management
-- Interactive 3D room planning
-- Better backend architecture, testing and deployment workflows
+A collection of public projects, prototypes and coursework. Select any card to explore its source and documentation.
 
-## Toolbox
+<div align="center">
+  <a href="https://github.com/mwerrtt/Tempo"><img src="assets/project-tempo.svg" alt="Tempo: Personal finance &amp; shared expenses" width="49%" /></a>
+  <a href="https://github.com/mwerrtt/motosiklet-bakim-takip"><img src="assets/project-motolog.svg" alt="MotoLog: Motorcycle maintenance tracker" width="49%" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/mwerrtt/dersloop"><img src="assets/project-dersloop.svg" alt="DersLoop: AI-assisted learning workspace" width="49%" /></a>
+  <a href="https://github.com/mwerrtt/TikTokRepostCleaner"><img src="assets/project-repost.svg" alt="TikTok Repost Cleaner: Browser-based repost removal" width="49%" /></a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/mwerrtt/s-navHesap"><img src="assets/project-sinav.svg" alt="SınavHesap: Exam grade planning tool" width="49%" /></a>
+  <a href="https://github.com/mwerrtt/mbp281-kitap-takip"><img src="assets/project-books.svg" alt="Book Tracker: A lightweight reading list" width="49%" /></a>
+</div>
+
+### More from the lab
+
+[Urla Olive](https://github.com/mwerrtt/urla-olive) — an educational, interactive food traceability simulation built with HTML, CSS and JavaScript. No live blockchain integration.
+
+## 02 — Toolbox
 
 | Area | Technologies |
 | :--- | :--- |
 | Backend | Java · Spring Boot · PHP · Laravel |
-| Interfaces | HTML · CSS · JavaScript · Bootstrap |
-| Databases | MySQL · H2 · SQL Server |
-| Other | Python · C# · Git · Docker |
+| Web | TypeScript · JavaScript · HTML · CSS · Next.js · Bootstrap |
+| Data | PostgreSQL · MySQL · H2 · SQL Server |
+| Development | Python · C# · Git · Docker |
 
-## Around the lab
+## 03 — Currently exploring
 
-Explore my [repositories](https://github.com/mwerrtt?tab=repositories) for experiments, coursework and applications.
+- **Tempo:** personal finance and shared spending, starting with a tested financial engine.
+- **Product engineering:** better backend architecture, automated tests and deployment workflows.
+- **Interactive experiences:** 3D interfaces and practical tools for everyday use.
 
-<sub>İzmir, Türkiye · Build with purpose.</sub>
+## 04 — Around the lab
+
+Browse my [public repositories](https://github.com/mwerrtt?tab=repositories) for experiments, student projects and applications. Some projects are early-stage; see their individual READMEs for current status and limitations.
+
+---
+<div align="center">
+  <sub>MW / DEVELOPER LAB · İZMİR, TÜRKİYE · BUILD WITH PURPOSE.</sub>
+</div>
