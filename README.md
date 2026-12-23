@@ -1,62 +1,35 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="MW Developer Lab — Mert Mustafa Arısoy" width="100%" />
-</div>
+<p align="center"><img src="assets/izmir-yilbasi.svg" width="100%" alt="Mert Mustafa Arısoy. İzmir’e kar pek yağmaz, ben de kodladım. Saat Kulesi gece yarısını vurunca körfezin üstündeki havai fişekler 2027 yazıyor. / It hardly ever snows in İzmir, so I coded some. The Clock Tower strikes midnight and fireworks write 2027."></p>
 
-<div align="center">
+**Merhaba, ben Mert.** İzmir Ekonomi Üniversitesi’nde Bilgisayar Programcılığı okuyorum. Aradığım şeyi bulamayınca kendim yapıyorum: Mac’teki dağınıklığı bulan bir arı, motosikletler için servis defteri, ödevlerimi toplayan bir ajanda.
 
-**I build what I wish existed.**
+**Hi, I’m Mert.** I study Computer Programming at İzmir University of Economics. When I can’t find the thing I need, I build it: a bee that finds the clutter on a Mac, a service log for motorcycles, an agenda that gathers my homework.
 
-Software development student · İzmir, Türkiye
+<p align="center"><img src="assets/cati.svg" width="100%" align="top" alt="Arısoy Apartmanı. Her pencerede bir proje oturuyor. / Every window is a project."><a href="https://github.com/mwerrtt/arin-mac"><img src="assets/pencere-arin.svg" width="50%" align="top" alt="Arın: Mac’indeki dağınıklığı bulan arı / A bee that finds the clutter on your Mac"></a><a href="https://github.com/mwerrtt/mbp281-rodaj"><img src="assets/pencere-rodaj.svg" width="50%" align="top" alt="Rodaj: Motosikletinin dijital servis defteri / A digital service log for your motorcycle"></a><a href="https://github.com/mwerrtt/Tempo"><img src="assets/pencere-tempo.svg" width="50%" align="top" alt="Tempo: Bugün ne kadar harcayabilirim? / How much can I spend today?"></a><a href="https://github.com/mwerrtt/dersloop"><img src="assets/pencere-dersloop.svg" width="50%" align="top" alt="DersLoop: Ders notundan kaydırmalık kartlar / Course notes, turned into swipeable cards"></a><a href="https://github.com/mwerrtt/macbook-lively"><img src="assets/pencere-lively.svg" width="50%" align="top" alt="MacBook Lively: Mac için canlı duvar kâğıtları / Live wallpapers for your Mac"></a><a href="https://github.com/mwerrtt/kodca"><img src="assets/pencere-kodca.svg" width="50%" align="top" alt="Kodca: Yazılım terimleri, Türkçe ve cebinde / Coding terms explained in Turkish, on iPhone"></a><a href="https://github.com/mwerrtt/ieu-bridge"><img src="assets/pencere-bridge.svg" width="50%" align="top" alt="İEÜ Bridge: Ödevlerin ve teslim saatlerin tek ajandada / Homework and deadlines in one agenda"></a><a href="https://github.com/mwerrtt/TikTokRepostCleaner"><img src="assets/pencere-repost.svg" width="50%" align="top" alt="Repost Cleaner: TikTok repostlarını tek seferde siler / Clears all your TikTok reposts in one go"></a><a href="https://github.com/mwerrtt?tab=repositories"><img src="assets/giris-kati.svg" width="100%" align="top" alt="Diğer projeler ve tüm depolar / More projects and all repositories"></a></p>
 
-[Selected work](#01--selected-work) · [Toolbox](#02--toolbox) · [Currently exploring](#03--currently-exploring) · [All repositories](https://github.com/mwerrtt?tab=repositories)
+<details>
+<summary><b>Apartman sakinleri, yazıyla</b> / The residents, in plain text</summary>
 
-</div>
+<br>
 
-I enjoy turning everyday problems into practical software — from financial planning and motorcycle maintenance to learning tools and small web utilities. My focus is backend development, data modeling, and building applications that are useful beyond the classroom.
+| Proje | Ne yapıyor? | What it does | Teknoloji |
+| :--- | :--- | :--- | :--- |
+| [Arın](https://github.com/mwerrtt/arin-mac) | macOS için açık kaynak disk temizliği. Şu an yalnızca tarıyor, henüz silmiyor. | Open-source disk cleanup for macOS. For now it scans and doesn’t delete yet. | Swift, SwiftUI |
+| [Rodaj](https://github.com/mwerrtt/mbp281-rodaj) | Motosiklet bakımı, kilometre ve masraf takibi | Motorcycle maintenance, mileage and cost tracking | PHP, JSON |
+| [Tempo](https://github.com/mwerrtt/Tempo) | Kişisel bütçe ve ortak harcama uygulaması, geliştiriliyor | Personal budget and shared expenses, in development | TypeScript, Supabase |
+| [DersLoop](https://github.com/mwerrtt/dersloop) | Ders notlarını kısa kartlara ve dinlenebilir özetlere çevirir | Turns course notes into short cards and audio reviews | Next.js, Electron |
+| [MacBook Lively](https://github.com/mwerrtt/macbook-lively) | Masaüstü ve kilit ekranı için canlı duvar kâğıtları | Live wallpapers for the desktop and lock screen | Swift, SwiftUI |
+| [Kodca](https://github.com/mwerrtt/kodca) | 327 terimlik Türkçe yazılım sözlüğü ve iPhone widget’ı | A Turkish dictionary of 327 coding terms, with an iPhone widget | Swift, WidgetKit |
+| [İEÜ Bridge](https://github.com/mwerrtt/ieu-bridge) | İEÜ öğrencileri için ödev ajandası. Bağımsız bir projedir, resmî uygulama değildir. | A homework agenda for IUE students. Independent, not an official app. | TypeScript, Electron |
+| [TikTok Repost Cleaner](https://github.com/mwerrtt/TikTokRepostCleaner) | Kendi hesabındaki tüm repostları tarayıcıdan siler | Removes every repost from your own account, in the browser | JavaScript |
+| [SınavHesap](https://github.com/mwerrtt/sinavHesap) | Finalden kaç alman gerektiğini hesaplar | Works out the score you need on your final | Next.js, PostgreSQL |
+| [MotoLog](https://github.com/mwerrtt/motosiklet-bakim-takip) | Motosiklet bakım ve servis takibi | Motorcycle service tracker | Java, Spring Boot |
+| [Kitap Takip](https://github.com/mwerrtt/mbp281-kitap-takip) | Küçük bir okuma listesi | A small reading list | PHP, JSON |
+| [Urla Olive](https://github.com/mwerrtt/urla-olive) | Zeytinyağı izlenebilirliği üzerine etkileşimli simülasyon | An interactive olive oil traceability simulation | HTML, CSS, JavaScript |
 
-## 01 — Selected work
+</details>
 
-A collection of public projects, prototypes and coursework. Select any card to explore its source and documentation.
+<br>
 
-<div align="center">
-  <a href="https://github.com/mwerrtt/Tempo"><img src="assets/project-tempo.svg" alt="Tempo: Personal finance &amp; shared expenses" width="49%" /></a>
-  <a href="https://github.com/mwerrtt/motosiklet-bakim-takip"><img src="assets/project-motolog.svg" alt="MotoLog: Motorcycle maintenance tracker" width="49%" /></a>
-</div>
+<p align="center"><img src="assets/tombala.svg" width="100%" alt="Tombala kartım, kullandığım teknolojiler / My stack on a Turkish New Year’s bingo card: Java, Spring Boot, PHP, Laravel, TypeScript, JavaScript, Next.js, HTML, CSS, PostgreSQL, MySQL, Python, C#, Swift, Docker, Git"></p>
 
-<div align="center">
-  <a href="https://github.com/mwerrtt/dersloop"><img src="assets/project-dersloop.svg" alt="DersLoop: AI-assisted learning workspace" width="49%" /></a>
-  <a href="https://github.com/mwerrtt/TikTokRepostCleaner"><img src="assets/project-repost.svg" alt="TikTok Repost Cleaner: Browser-based repost removal" width="49%" /></a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/mwerrtt/s-navHesap"><img src="assets/project-sinav.svg" alt="SınavHesap: Exam grade planning tool" width="49%" /></a>
-  <a href="https://github.com/mwerrtt/mbp281-kitap-takip"><img src="assets/project-books.svg" alt="Book Tracker: A lightweight reading list" width="49%" /></a>
-</div>
-
-### More from the lab
-
-[Urla Olive](https://github.com/mwerrtt/urla-olive) — an educational, interactive food traceability simulation built with HTML, CSS and JavaScript. No live blockchain integration.
-
-## 02 — Toolbox
-
-| Area | Technologies |
-| :--- | :--- |
-| Backend | Java · Spring Boot · PHP · Laravel |
-| Web | TypeScript · JavaScript · HTML · CSS · Next.js · Bootstrap |
-| Data | PostgreSQL · MySQL · H2 · SQL Server |
-| Development | Python · C# · Git · Docker |
-
-## 03 — Currently exploring
-
-- **Tempo:** personal finance and shared spending, starting with a tested financial engine.
-- **Product engineering:** better backend architecture, automated tests and deployment workflows.
-- **Interactive experiences:** 3D interfaces and practical tools for everyday use.
-
-## 04 — Around the lab
-
-Browse my [public repositories](https://github.com/mwerrtt?tab=repositories) for experiments, student projects and applications. Some projects are early-stage; see their individual READMEs for current status and limitations.
-
----
-<div align="center">
-  <sub>MW / DEVELOPER LAB · İZMİR, TÜRKİYE · BUILD WITH PURPOSE.</sub>
-</div>
+<p align="center"><img src="assets/iyi-seneler.svg" width="100%" alt="İyi seneler! Kordon’da motosikletle geçen kasklı bir sürücü, arkasında bir hediye. / Happy new year from İzmir!"></p>
